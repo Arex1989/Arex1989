@@ -38,6 +38,16 @@ The NRW automation project is maintained as a private and sanitised portfolio re
 
 ### Featured Engineering Projects
 
+#### Enterprise Cloud Platform / Azure Landing Zone
+
+Azure, Terraform, Azure Policy, Microsoft Entra ID, GitHub Actions and OIDC.
+
+Designed and implemented a governed Azure landing zone for Dev, Test and Production workloads with hub-and-spoke networking, Azure RBAC, mandatory resource tagging, Private DNS, Key Vault foundations, centralized Log Analytics, Terraform remote state and controlled CI/CD workflows.
+
+[View repository](https://github.com/Arex1989/enterprise-cloud-landing-zone)
+
+
+
 #### Multi-Cloud DevSecOps Infrastructure Automation
 
 AWS, Azure, Terraform, GitHub Actions, OIDC, Linux, IAM and monitoring.
